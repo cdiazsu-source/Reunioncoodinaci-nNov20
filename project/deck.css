@@ -215,3 +215,24 @@ h2, h3 { color: #042361; font-weight: 800; letter-spacing: -1px; }
 .en .pic img[alt^="Ocho"] { width: 1040px; }
 .en .pic img.fr { width: 1176px; }
 .ig .main .perfil { max-width: 760px; }
+.en .card.main .ph.url { font-size: 22px; color: #0B7FA6; overflow-wrap: anywhere; }
+.en .pic.two .fg { display: flex; flex-direction: column; gap: 8px; }
+.en .pic img.web { width: 560px; height: 350px; object-fit: cover; object-position: top; }
+.en .pic img.sq { width: 560px; height: 560px; object-fit: cover; object-position: top; }
+.bq .card.ic { width: 330px; flex: none; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.bq .card.ic .ico { width: 120px; height: 120px; }
+.bq .card.ic .ph { font-size: 25px; line-height: 1.3; }
+.bq .card.ic.ok { background: #DDF4EA; border-color: #0F7A55; }
+.bq .card.ic.ok .k { color: #0F7A55; }
+.bq .card.ic.bad { background: #FDE8E5; border-color: #B42318; }
+.bq .card.ic.bad .k { color: #B42318; }
+.bq .row { min-height: 520px; }
+.bq .card.main .ph { font-size: 32px; }
+.bq .card.main .val { font-size: 48px; }
+.bq .card.ic { width: 420px; }
+.bq .card.ic .ico { width: 200px; height: 200px; }
+.bq .card.ic .ph { font-size: 30px; }
+.fi .card.fc { flex: 1; display: flex; align-items: center; gap: 32px; padding: 32px; }
+.fi .card.fc img { width: 360px; height: 360px; object-fit: contain; border-radius: 16px; flex: none; }
+.fi .card.fc .val { font-size: 40px; }
+.fi .card.fc .ph { font-size: 28px; }
