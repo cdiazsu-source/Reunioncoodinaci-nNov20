@@ -32,7 +32,7 @@ Datos tomados de la hoja «Estrategias Tecnológicas-Planeación 2026-2».
 
 | Entregable | Estado | Avance | Próximo paso |
 |---|---|---|---|
-| **Microtalleres UIFCE** | En proceso | 10 %<br>Ya se definieron los microtalleres y se prepararon la modalidad y los incentivos con corresponsabilidad.<br>Prioridad: cronograma consolidado de eventos generales ET 2026-2.<br>Comentario: Angelica 2, Jean Carlos y Juan Rincon; validado por corresponsabilidad. | Al menos 1 microtaller dictado y otro programado y difundido.<br>Comentario en la hoja: implementar certificado de asistencia. |
+| **Microtalleres UIFCE** | En proceso | 80 %<br>3 microtalleres completados y otros 2 en proceso. Asistencia hasta el momento: 78 personas.<br>Ya se definieron los microtalleres y se prepararon la modalidad y los incentivos con corresponsabilidad.<br>Prioridad: cronograma consolidado de eventos generales ET 2026-2.<br>Comentario: Angelica 2, Jean Carlos y Juan Rincon; validado por corresponsabilidad. | Al menos 1 microtaller dictado y otro programado y difundido.<br>A la espera de enviar los certificados de los tres primeros; a quienes tenían corresponsabilidad y aprobaron ya se les envió el consolidado.<br>Comentario en la hoja: implementar certificado de asistencia. |
 | **Semana UIFCE — primera edición** | Sin estado registrado | 75 %<br>Preparar la difusión de lo hecho en la semana como un recap. | Ejecutar la final de la hackatón o, al menos, definir la fecha final. |
 
 ## Frente 4 · Gestión y nuevos proyectos
