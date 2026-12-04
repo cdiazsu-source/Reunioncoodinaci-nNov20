@@ -183,3 +183,7 @@ h2, h3 { color: #042361; font-weight: 800; letter-spacing: -1px; }
 .foot, .pg { color: #525C76; }
 .datechip { display: inline-block; align-self: flex-start; margin-top: 16px; font-size: 26px; font-weight: 800; color: #042361; background: #44D3FE; padding: 8px 24px; border-radius: 999px; }
 .card .ph b { color: #0F7A55; }
+.mt .card { padding: 32px; }
+.mt .card .ph { font-size: 25px; line-height: 1.3; }
+.mt .card .ph + .ph { margin-top: 10px; }
+.mt .card .val { font-size: 40px; }
