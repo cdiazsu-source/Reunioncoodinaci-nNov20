@@ -25,7 +25,7 @@ Datos tomados de la hoja «Estrategias Tecnológicas-Planeación 2026-2».
 
 | Entregable | Estado | Avance | Próximo paso |
 |---|---|---|---|
-| **Piezas gráficas y material audiovisual** | En proceso | 80 %<br>Se habló con Luis, de Comunicaciones, y hay contacto por WhatsApp.<br>Se hizo el formato de noticias UIFCE (3 videos) y el aplicativo de salones. | Al menos 3 videos con edición en cualquier formato.<br>Al menos 4 ideas de videos con guion y personas que participan.<br>El miércoles se grabará el video de apoyos académicos.<br>Ajuste previsto: cambiar enfoque. |
+| **Piezas gráficas y material audiovisual** | En proceso | 80 %<br>Se habló con Luis, de Comunicaciones, y hay contacto por WhatsApp.<br>Se hizo el formato de noticias UIFCE (3 videos) y el aplicativo de salones. | Al menos 3 videos con edición en cualquier formato.<br>Al menos 4 ideas de videos con guion y personas que participan.<br>Ya se grabaron los videos de apoyos académicos y de Cursos Libres con Comunicaciones FCE; a la espera de que los entreguen.<br>Ajuste previsto: cambiar enfoque. |
 | **Línea gráfica de Cursos Libres** | En proceso | 50 %<br>OK. | Actualizar la línea gráfica física con los cursos nuevos.<br>Ajuste previsto: meter SAP. Comentario en la hoja: agregar el curso nuevo «Introducción a SAP». |
 
 ## Frente 3 · Eventos y comunidad
