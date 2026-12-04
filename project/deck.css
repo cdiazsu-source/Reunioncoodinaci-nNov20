@@ -250,3 +250,5 @@ h2, h3 { color: #042361; font-weight: 800; letter-spacing: -1px; }
 .cv li { display: flex; justify-content: space-between; gap: 12px; font-size: 23px; line-height: 1.5; color: #525C76; }
 .cv li b { font-family: 'Montserrat', Arial, sans-serif; font-weight: 800; font-size: 22px; color: #4574B9; flex: none; }
 .cv li b.done { color: #0F7A55; }
+.en .card.main .btn { display: inline-block; align-self: flex-start; margin-top: 24px; text-align: center; font-size: 26px; font-weight: 800; color: #FEFEFE; background: #4574B9; padding: 16px 28px; border-radius: 999px; text-decoration: none; }
+.en .card.main .btn:hover { background: #042361; }
