@@ -291,3 +291,4 @@ h2, h3 { color: #042361; font-weight: 800; letter-spacing: -1px; }
 .en.an .pic img[alt^="Collage"] { width: 836px; height: 546px; object-fit: cover; }
 .en .pic img[alt^="Siete tarjetas"] { width: 1000px; height: 571px; object-fit: cover; }
 .en.yv .pic img { width: 900px; height: 422px; object-fit: cover; }
+.en.ml .pic img { width: 880px; height: 480px; object-fit: cover; background: #3A3A3A; }
