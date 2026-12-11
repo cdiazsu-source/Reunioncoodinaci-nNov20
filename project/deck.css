@@ -339,3 +339,6 @@ h2, h3 { color: #042361; font-weight: 800; letter-spacing: -1px; }
 @keyframes reelmove { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .reel .track { animation: none; } }
 #ent-perfiles .pic.two .fg img.web { height: 300px; }
+.vv .card.main .k2 { font-size: 18px; font-weight: 800; letter-spacing: .08em; color: #4574B9; margin: 10px 0 4px; }
+.vv .card.main ul.bl { margin: 0; padding-left: 22px; font-size: 25px; line-height: 1.25; color: #525C76; }
+.vv .card.main ul.bl li { margin-bottom: 5px; }
