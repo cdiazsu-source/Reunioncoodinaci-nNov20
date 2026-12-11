@@ -305,3 +305,4 @@ h2, h3 { color: #042361; font-weight: 800; letter-spacing: -1px; }
 .vv figure { margin: 0; }
 .vv figure img { display: block; width: 270px; height: 480px; object-fit: cover; border-radius: 16px; background: #1B1B1B; border: 0; }
 .vv figcaption { font-size: 22px; line-height: 1.3; color: #5A6675; margin-top: 8px; }
+.en.ca .pic img { width: 840px; height: 525px; object-fit: cover; object-position: 50% 0; }
