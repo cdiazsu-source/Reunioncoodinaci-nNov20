@@ -306,3 +306,14 @@ h2, h3 { color: #042361; font-weight: 800; letter-spacing: -1px; }
 .vv figure img { display: block; width: 270px; height: 480px; object-fit: cover; border-radius: 16px; background: #1B1B1B; border: 0; }
 .vv figcaption { font-size: 22px; line-height: 1.3; color: #5A6675; margin-top: 8px; }
 .en.ca .pic img { width: 840px; height: 525px; object-fit: cover; object-position: 50% 0; }
+.ig .main .tt { display: inline-block; margin-top: 10px; font-size: 22px; font-weight: 800; color: #FEFEFE; background: #4574B9; padding: 10px 22px; border-radius: 99px; text-decoration: none; }
+.ig .main .tt:hover { background: #042361; }
+.ig .main .perfil { max-width: 440px; margin-top: 10px; }
+.carp { width: min(640px, 92vw); }
+.car { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+.car figure { flex: 0 0 100%; margin: 0; scroll-snap-align: center; }
+.car img { border: 1px solid #D5DCE8; }
+.car figcaption { font-size: 18px; font-weight: 700; color: #042361; margin: 8px 4px 0; }
+#ent-perfiles .card.main .btn { font-size: 20px; padding: 10px 20px; margin-top: 0; }
+#ent-perfiles .card.main .bts { gap: 10px; margin-top: 14px; }
+#ent-perfiles .card.main .p1x { display: none; }
