@@ -288,4 +288,5 @@ h2, h3 { color: #042361; font-weight: 800; letter-spacing: -1px; }
 .en .card.main .bts { display: flex; gap: 16px; flex-wrap: wrap; }
 .en .card.main .btn.alt { background: #FFFFFF; color: #042361; border: 3px solid #4574B9; padding: 13px 25px; }
 .en .card.main .btn.alt:hover { background: #EAE9CB; }
-.an .pic img { width: 836px; height: 546px; object-fit: cover; }
+.en.an .pic img[alt^="Collage"] { width: 836px; height: 546px; object-fit: cover; }
+.en .pic img[alt^="Siete tarjetas"] { width: 1000px; height: 571px; object-fit: cover; }
