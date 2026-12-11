@@ -317,3 +317,12 @@ h2, h3 { color: #042361; font-weight: 800; letter-spacing: -1px; }
 #ent-perfiles .card.main .btn { font-size: 20px; padding: 10px 20px; margin-top: 0; }
 #ent-perfiles .card.main .bts { gap: 10px; margin-top: 14px; }
 #ent-perfiles .card.main .p1x { display: none; }
+.ig .main .perfs { display: flex; gap: 14px; align-items: flex-start; margin-top: 10px; }
+.ig .main .perfs .perfil { width: auto; max-width: none; height: 170px; margin-top: 0; flex: 0 1 auto; min-width: 0; object-fit: cover; object-position: 50% 0; }
+.ig .main .perfs .perfil.tt { height: 170px; }
+#ent-instagram .main { padding: 22px 28px; }
+#ent-instagram .main .val { margin-bottom: 4px; }
+#ent-instagram .main .ph { font-size: 21px; line-height: 1.25; margin: 0 0 5px; }
+#ent-instagram .main .tt { margin-top: 4px; }
+#ent-instagram .main .perfs { margin-top: 6px; }
+#ent-instagram .main .perfs .perfil { height: 185px; }
